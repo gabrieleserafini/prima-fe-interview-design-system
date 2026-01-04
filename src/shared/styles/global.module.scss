@@ -1,0 +1,21 @@
+@use '@/tokens/index.scss' as *;
+
+
+@mixin body-m {
+    font-family: var(--font-family-primary);
+    font-size: var(--text-body-m-size);
+    line-height: var(--text-line-height);
+}
+
+@mixin body-s {
+    font-family: var(--font-family-primary);
+    font-size: var(--text-body-s-size);
+    line-height: var(--text-line-height);
+}
+
+@mixin color-transition {
+    transition:
+        color var(--transition-base),
+        background-color var(--transition-base),
+        border-color var(--transition-base);
+}

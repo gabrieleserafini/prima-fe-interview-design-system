@@ -1,0 +1,27 @@
+:root {
+    /* Reference */
+    --color-black: #000000;
+    --color-inverse: #1B2134;
+    --color-inverse-active: #585D71;
+    --color-inverse-hover: #343A4E;
+    --color-on-inverse: #FFFFFF;
+    --color-on-neutral: #1B2134;
+    --color-outline: #D3D3DC;
+    --color-outline-hover: #C4C5CF;
+    --color-surface-hover: #F6F6FA;
+    --color-surface-high: #F1F1F7;
+    --color-surface-active: #F1F1F7;
+    --color-surface-positive: #B1FFC7;
+    --color-surface-negative: #FFBFB1;
+
+
+    /* Theme and system tokens if needed */
+    color-scheme: light;
+
+    &[data-theme='dark'] {
+        color-scheme: dark;
+    }
+
+    --color-sys-background: light-dark(var(--color-on-inverse), var(--color-inverse));
+    --color-sys-text-primary: light-dark(var(--color-on-inverse), var(--color-inverse));
+}

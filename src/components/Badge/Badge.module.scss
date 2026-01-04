@@ -1,0 +1,30 @@
+@use '@/tokens/index.scss' as *;
+@use '@/shared/styles/global.module.scss' as *;
+
+.badge {
+    @include body-s;
+    font-weight: var(--text-weight-bold);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--spacing-3xs) var(--spacing-2xs);
+    border-radius: var(--rounded-md);
+    white-space: nowrap;
+    color: var(--color-on-neutral);
+
+    &--neutral {
+        background-color: var(--color-surface-high);
+    }
+
+    &--positive {
+        background-color: var(--color-surface-positive);
+    }
+
+    &--negative {
+        background-color: var(--color-surface-negative);
+    }
+
+    @media (max-width: $breakpoint-mobile) {
+        padding: var(--spacing-4xs) var(--spacing-3xs);
+    }
+}

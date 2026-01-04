@@ -1,0 +1,105 @@
+@use '@/tokens/index.scss' as *;
+@use '@/shared/styles/global.module.scss' as *;
+
+
+.tab {
+    all: unset;
+    @include body-m;
+    @include color-transition;
+    box-sizing: border-box;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    height: var(--height-button-base);
+    color: var(--color-on-neutral);
+    font-weight: var(--text-weight-bold);
+    white-space: nowrap;
+    gap: var(--spacing-2xs);
+
+    &:focus-visible {
+        outline: 2px solid var(--color-inverse);
+        outline-offset: 2px;
+        z-index: 1;
+
+    }
+
+    @media (max-width: $breakpoint-mobile) {
+        height: var(--height-button-mobile);
+    }
+
+    &--pill {
+        padding: var(--spacing-0) var(--spacing-s);
+        border-radius: var(--rounded-full);
+
+        &:not([data-state='active']) {
+            border: 1px solid var(--color-outline);
+
+            &:hover {
+                background-color: var(--color-surface-hover);
+                border-color: var(--color-outline-hover);
+            }
+
+            &:active {
+                border-color: var(--color-surface-active);
+                background-color: var(--color-outline);
+            }
+        }
+
+        &[data-state='active'] {
+            background-color: var(--color-inverse);
+            color: var(--color-on-inverse);
+            border: none;
+
+            &:hover {
+                background-color: var(--color-inverse-hover);
+            }
+
+            &:active {
+                background-color: var(--color-inverse-active);
+            }
+        }
+
+        @media (max-width: $breakpoint-mobile) {
+            padding: var(--spacing-0) var(--spacing-xs);
+            gap: var(--spacing-xs);
+        }
+    }
+
+    &--underline {
+        position: relative;
+        border-radius: var(--rounded-2xs);
+
+        &::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background-color: transparent;
+            border-radius: var(--rounded-full);
+        }
+
+        &:not([data-state='active']) {
+
+            &:hover::after,
+            &:active::after,
+            &:focus-visible::after {
+                background-color: var(--color-outline-hover);
+            }
+        }
+
+        &[data-state='active'] {
+
+            &::after {
+                background-color: var(--color-inverse);
+            }
+        }
+    }
+}
+
+.tabBadge {
+    display: inline-flex;
+    margin-left: var(--spacing-3xs);
+}

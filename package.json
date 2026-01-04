@@ -1,0 +1,42 @@
+{
+  "name": "fe-interview-design-system",
+  "private": true,
+  "version": "0.0.0",
+  "packageManager": "pnpm@9.0.0",
+  "type": "module",
+  "scripts": {
+    "build-storybook": "storybook build",
+    "dev": "vite",
+    "check": "biome check . --no-errors-on-unmatched",
+    "check:fix": "biome check . --write",
+    "storybook": "storybook dev -p 6006",
+    "test": "vitest run",
+    "tsc": "tsc -b"
+  },
+  "dependencies": {
+    "classnames": "^2.5.1",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.3.7",
+    "@storybook/addon-docs": "^9.1.5",
+    "@storybook/react-vite": "^9.1.5",
+    "@testing-library/dom": "^10.4.1",
+    "@testing-library/jest-dom": "^6.8.0",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/user-event": "^14.6.1",
+    "@types/jest": "^30.0.0",
+    "@types/react": "^19.1.12",
+    "@types/react-dom": "^19.1.9",
+    "@typescript-eslint/eslint-plugin": "^8.43.0",
+    "@typescript-eslint/parser": "^8.43.0",
+    "@vitejs/plugin-react-swc": "^4.0.1",
+    "jsdom": "^26.1.0",
+    "sass-embedded": "^1.97.1",
+    "storybook": "^9.1.5",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.5",
+    "vitest": "^3.2.4"
+  }
+}

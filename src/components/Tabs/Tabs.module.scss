@@ -1,0 +1,7 @@
+@use '@/tokens/index.scss' as *;
+
+.tabs {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}

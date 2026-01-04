@@ -1,0 +1,29 @@
+@use '@/tokens/index.scss' as *;
+
+.tabList {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    padding: var(--spacing-3xs);
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+
+    &::-webkit-scrollbar {
+        display: none;
+    }
+
+    gap: var(--spacing-xs);
+
+    @media (max-width: $breakpoint-mobile) {
+        gap: var(--spacing-2xs);
+    }
+
+    &--underline {
+        gap: var(--spacing-xl);
+
+        @media (max-width: $breakpoint-mobile) {
+            gap: var(--spacing-l);
+        }
+    }
+}
